@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102480342359",
+    "project_id": "math-9b005",
+    "storage_bucket": "math-9b005.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102480342359:android:a360c996048a7788f32212",
+        "android_client_info": {
+          "package_name": "com.itkamianets.mathrunner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPImsyHfJsWViZMWCj5e2n9R2g_Y0n_2w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
